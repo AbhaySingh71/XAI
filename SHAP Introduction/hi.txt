@@ -1,2 +1,2 @@
-tty h htdi
+
 nnn
